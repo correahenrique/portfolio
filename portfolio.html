@@ -1,157 +1,386 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Henrique Correa - Portfólio Digital</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio Digital de Henrique Correa - Registro de atividades de Programação Orientada a Objetos e projetos interdisciplinares">
+  <title>Portfólio Digital | Henrique Correa</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    @keyframes mudarCorRGB {
+      0% { color: #ff3c3c; }
+      33% { color: #3cff3c; }
+      66% { color: #3c5aff; }
+      100% { color: #ff3c3c; }
+    }
+  </style>
 </head>
 
 <body>
-    <header>
-        <nav>
-            <a href="index.html#inicio">Início</a>
-            <a href="index.html#sobre">Sobre</a>
-            <a href="index.html#experiencia">Experiência</a>
-            <a href="index.html#projetos">Projetos</a>
-            <a href="index.html#formacao">Formação</a>
-            <a href="portfolio.html" style="animation: mudarCorRGB 5s infinite; font-weight: bold;">Portfólio
-                Digital</a>
-            <a href="index.html#contato">Contato</a>
-        </nav>
-    </header>
 
-    <main>
-        <!-- SESSÃO DE ATIVIDADES DE POO -->
-        <section>
-            <h2>Portfólio Digital — Registro das Aulas & Atividades</h2>
-            <p>
-                Espaço dedicado ao registro contínuo das aulas, resoluções de exercícios,
-                anexos de documentos e reflexões sobre o aprendizado acumulado.
-            </p>
-            <div class="grid-atividades">
+  <!-- =========================
+         HEADER / NAVEGAÇÃO
+    ========================== -->
+  <header class="header">
+    <nav class="navbar container">
 
-                <!-- Card da atividade -->
-                <div class="card">
-                    <h3>Atividade — 07/08/2026</h3>
-                    <p><strong>Tema da aula: </strong> Introdução e Apresentação da Disciplina</p>
-                    <p>
-                        Aula inaugural dedicada à apresentação, contextualização dos objetivos da matéria e
-                        visão geral sobre os conteúdos que serão abordados ao longo do semestre.
-                    </p>
-                </div>
+      <a href="index.html" class="logo">
+        HC<span>.</span>
+      </a>
 
-                <!-- Card da atividade -->
-                <div class="card">
-                    <h3>Atividade — 14/08/2026</h3>
-                    <p><strong>Tema da aula: </strong> Atividades de Revisão - Programação Orientada a Objetos (POO)</p>
-                    <p>
-                        Resolução de estudo de caso focado na identificação prática dos pilares da POO (Classes,
-                        Objetos,
-                        Herança, Polimorfismo e Encapsulamento)
-                    </p>
-                    <p>
-                        📄 <strong>Arquivo da Atividade:</strong>
-                        <a href="assets/pdfs/14_08 Atividades_  POO.pdf" target="_blank" class="botao-pdf">PDF da
-                            atividade aqui!!!</a>
-                    </p>
-                </div>
+      <ul class="nav-links">
+        <li><a href="index.html#inicio">Início</a></li>
+        <li><a href="index.html#sobre">Sobre</a></li>
+        <li><a href="index.html#experiencia">Experiência</a></li>
+        <li><a href="index.html#projetos">Projetos</a></li>
+        <li><a href="index.html#formacao">Formação</a></li>
+        <li><a href="portfolio.html" style="animation: mudarCorRGB 5s infinite; font-weight: bold;">Portfólio Digital</a></li>
+        <li><a href="index.html#contato">Contato</a></li>
+      </ul>
 
-                <!-- Card da atividade -->
-                <div class="card">
-                    <h3>Atividade — 21/08/2026</h3>
-                    <p><strong>Tema da aula: </strong> Exercícios e Prática em Python - Programação Orientada a Objetos
-                        (POO)</p>
-                    <p>
-                        Modelagem e implementação prática em Python abordando herança, polimorfismo e encapsulamento em
-                        diversos cenários (Concessionária, Banco, Padaria, Restaurante e Clínica Veterinária).
-                    </p>
-                    <p>
-                        📄 <strong>Arquivo da Atividade:</strong>
-                        <a href="assets/pdfs/ATIVIDADE POO WALDINELLY.pdf" target="_blank" class="botao-pdf">PDF da
-                            atividade aqui!!!</a>
-                    </p>
-                </div>
+    </nav>
+  </header>
 
-                <!-- Card da atividade -->
-                <div class="card">
-                    <h3>Atividade — 28/08/2026</h3>
-                    <p><strong>Tema da aula: </strong> Apresentação dos Trabalhos Práticos</p>
-                    <p>
-                        Aula dedicada às apresentações dos trabalhos desenvolvidos no dia 21/08,
-                        com feedbacks e discussões em sala.
-                    </p>
-                </div>
 
-                <!-- Card da atividade -->
-                <div class="card">
-                    <h3>Atividade — 04/09/2026</h3>
-                    <p><strong>Tema da aula: </strong> Avaliação I - Prova Presencial de POO</p>
-                    <p>
-                        Realização da primeira avaliação da disciplina, focada na verificação de
-                        conceitos teóricos e fundamentos da Programação Orientada a Objetos.
-                    </p>
-                    <p>
-                        📄 <strong>Arquivo disponibilizado pela professora:</strong>
-                        <a href="assets/pdfs/Orientacao_Avaliacao_I_TP_I_DSM.pdf" target="_blank" class="botao-pdf">PDF
-                            de Orientação da Prova</a>
-                    </p>
-                </div>
+  <main>
 
+    <!-- =========================
+             HERO / INÍCIO
+        ========================== -->
+    <section class="hero portfolio-hero">
+
+      <div class="hero-background"></div>
+
+      <div class="container hero-content">
+
+        <p class="hero-tag">
+          Programação Orientada a Objetos
+        </p>
+
+        <h1>
+          Portfólio <span>Digital</span>
+        </h1>
+
+        <p class="hero-description">
+          Registro contínuo das aulas, resoluções de exercícios,
+          anexos de documentos e reflexões sobre o aprendizado acumulado
+          na disciplina de Programação Orientada a Objetos.
+        </p>
+
+        <div class="hero-location">
+          <span>●</span> FATEC Indaiatuba
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =========================
+             ATIVIDADES DE POO
+        ========================== -->
+    <section class="section">
+
+      <div class="container">
+
+        <div class="section-title">
+          <p>01 — REGISTRO DE AULAS</p>
+          <h2>Atividades Desenvolvidas</h2>
+          <p class="section-subtitle">
+            Espaço dedicado ao registro contínuo das aulas, resoluções de exercícios,
+            anexos de documentos e reflexões sobre o aprendizado acumulado.
+          </p>
+        </div>
+
+        <div class="portfolio-categories-grid">
+
+          <div class="portfolio-category-card featured">
+            <div class="category-icon">📅</div>
+            <h3>Atividade — 07/08/2026</h3>
+            <p><strong>Tema da aula: </strong> Introdução e Apresentação da Disciplina</p>
+            <p>Aula inaugural dedicada à apresentação, contextualização dos objetivos da matéria e visão geral sobre os conteúdos que serão abordados ao longo do semestre.</p>
+            <div class="document-link">
+              <strong>Material inicial da disciplina:</strong>
+              <a href="assets/pdfs/01_2026-08_Introducao_POO.pdf" target="_blank">PDF de Introdução</a>
             </div>
-        </section>
+          </div>
 
-        <!-- NOVA SESSÃO: PROJETO DESTAQUE (ÁGIL) -->
-        <section style="margin-top: 50px;">
-            <h2>Projeto POO (PI) — Destaque</h2>
-            <p>
-                Apresentação do projeto interdisciplinar desenvolvido ao longo do curso.
-            </p>
-            <div class="grid-atividades">
-
-                <!-- Card do Projeto ÁGIL -->
-                <div class="card" style="border-left: 6px solid #097D6A; background-color: #18181d;">
-                    <h3 style="color: #097D6A;">PROJETO ÁGIL - GERENCIAMENTO DE ESTOQUE</h3>
-                    <p><strong>Tema: </strong> Plataforma de Gerenciamento de Estoque B2B (SaaS)</p>
-                    <p>
-                        <strong>Escopo: </strong> O ÁGIL é um sistema web focado em clínicas hospitalares para eliminar
-                        a desorganização e a falta de acesso à informação. O sistema integra a identidade do funcionário
-                        à movimentação do item, garantindo que 100% do estoque seja justificado.
-                    </p>
-                    <p>
-                        <strong>Tecnologias: </strong> HTML5, CSS3 e Bootstrap.
-                    </p>
-                    <p>
-                        <strong>Integrantes: </strong>
-                    <ul>
-                        <li>Alice Góes</li>
-                        <li>Henrique Correa</li>
-                        <li>Lívia Hayashida</li>
-                        <li>Sara Rossi</li>
-                        <li>Vicenzo Cirilo</li>
-                    </ul>
-
-                    </p>
-                    <p>
-                        📄 <strong>Documentação Oficial:</strong>
-                        <a href="assets/pdfs/Projeto_Integrador.pdf" target="_blank" class="botao-pdf">Acessar PDF do
-                            PI</a>
-                    </p>
-                    <p>
-                        🎨 <strong>Design e Protótipos:</strong>
-                        <a href="https://canva.link/vj2kodwl066f2cm" target="_blank" class="botao-pdf">Ver Telas no
-                            Canva</a>
-                    </p>
-                </div>
-
+          <div class="portfolio-category-card">
+            <div class="category-icon">📅</div>
+            <h3>Atividade — 14/08/2026</h3>
+            <p><strong>Tema da aula: </strong> Ambiente de Programação (JDK) & Configuração do Replit</p>
+            <p>Instalação, configuração e utilização do Java Development Kit (JDK) por meio do Replit, bem como as funcionalidades associadas ao ambiente para início da programação em Java.</p>
+            <div class="tags">
+              <span>Java</span>
+              <span>JDK</span>
+              <span>Replit</span>
             </div>
-        </section>
-    </main>
+          </div>
 
-    <footer>
-        <p>© 2026 Henrique Correa</p>
-    </footer>
+          <div class="portfolio-category-card">
+            <div class="category-icon">📅</div>
+            <h3>Atividade — 21/08/2026</h3>
+            <p><strong>Tema da aula: </strong> Conceitos da Programação Orientada a Objetos</p>
+            <p>Abordagem dos conceitos fundamentais relacionados à POO — objetos, classes, atributos, métodos, instanciação, encapsulamento, abstração, herança e polimorfismo.</p>
+            <div class="document-link">
+              <strong>Material da atividade:</strong>
+              <a href="assets/pdfs/02_2026-08_Conceitos_Fundamentais_POO.pdf" target="_blank">PDF de Conceitos Fundamentais</a>
+            </div>
+            <div class="tags">
+              <span>POO</span>
+              <span>Classes</span>
+              <span>Objetos</span>
+            </div>
+          </div>
+
+          <div class="portfolio-category-card">
+            <div class="category-icon">📅</div>
+            <h3>Atividade — 28/08/2026</h3>
+            <p><strong>Tema da aula: </strong> Desenvolvimento de Programas com Classes & Exercícios Práticos</p>
+            <p>Criação de programas simples para compreender a manipulação de classes, objetos, definição de atributos e utilização de métodos e construtores.</p>
+            <div class="tags">
+              <span>Classes</span>
+              <span>Programação</span>
+              <span>Java</span>
+            </div>
+          </div>
+
+          <div class="portfolio-category-card">
+            <div class="category-icon">📅</div>
+            <h3>Atividade — 04/09/2026</h3>
+            <p><strong>Tema da aula: </strong> Avaliação I - Prova Presencial de POO</p>
+            <p>Realização da primeira avaliação da disciplina, focada na verificação de conceitos teóricos e fundamentos da Programação Orientada a Objetos.</p>
+            <div class="document-link">
+              <strong>Arquivo disponibilizado pela professora:</strong>
+              <a href="assets/pdfs/07_2026-09_Orientacao_Avaliacao_I.pdf" target="_blank">PDF de Orientação da Prova</a>
+            </div>
+          </div>
+
+          <div class="portfolio-category-card">
+            <div class="category-icon">📅</div>
+            <h3>Atividade — 10/09/2026</h3>
+            <p><strong>Tema da aula: </strong> Conceitos de POO com Listas</p>
+            <p>Atividade prática focando nos conceitos de POO utilizando listas. O objetivo foi criar uma estrutura com métodos que permitem manipular dados dentro de uma lista. O aprendizado desta aula enfatiza tanto a organização de classes quanto a interação entre diferentes objetos dentro de uma mesma estrutura, consolidando o entendimento sobre encapsulamento e modularidade.</p>
+            <div class="document-link">
+              <strong>Arquivo disponibilizado pela professora:</strong>
+              <a href="assets/pdfs/03_2026-09_POO_Com_Listas.pdf" target="_blank">PDF da Atividade de POO com Listas</a>
+            </div>
+            <div class="tags">
+              <span>POO</span>
+              <span>Listas</span>
+              <span>Python</span>
+            </div>
+          </div>
+
+          <div class="portfolio-category-card">
+            <div class="category-icon">📅</div>
+            <h3>Atividade — 17/09/2026</h3>
+            <p><strong>Tema da aula: </strong> Estudo de Caso em Python com SQLite</p>
+            <p>Nesta atividade, foram analisados e discutidos os conceitos práticos de integração entre Python e SQLite, com foco no desenvolvimento de um sistema para controle de presença de alunos. A atividade envolveu a leitura de estudo de caso e reflexão sobre a implementação utilizando bibliotecas como tkinter e sqlite3.</p>
+            <div class="document-link">
+              <strong>Arquivo disponibilizado pela professora:</strong>
+              <a href="assets/pdfs/04_2026-09_Estudo_Caso_Tkinter_SQLite.pdf" target="_blank">PDF do Estudo de Caso com Tkinter e SQLite</a>
+            </div>
+            <div class="tags">
+              <span>SQLite</span>
+              <span>Tkinter</span>
+              <span>Python</span>
+            </div>
+          </div>
+
+          <div class="portfolio-category-card">
+            <div class="category-icon">📅</div>
+            <h3>Atividade — 24/09/2026</h3>
+            <p><strong>Tema da aula: </strong> Estudo de Caso - Sistema de Biblioteca</p>
+            <p>Atividade discursiva que aborda um sistema de biblioteca em Python, com análise da implementação proposta. O estudo de caso explora conceitos de POO aplicados a um cenário real, incluindo classes como Usuário, Livro e Empréstimo, além de considerações sobre o desenvolvimento modular e os padrões de projeto utilizados.</p>
+            <div class="document-link">
+              <strong>Arquivo disponibilizado pela professora:</strong>
+              <a href="assets/pdfs/05_2026-09_Estudo_Caso_Sistema_Biblioteca.pdf" target="_blank">PDF do Estudo de Caso - Sistema de Biblioteca</a>
+            </div>
+            <div class="tags">
+              <span>Banco de Dados</span>
+              <span>Sistema Biblioteca</span>
+              <span>Python</span>
+            </div>
+          </div>
+
+          <div class="portfolio-category-card">
+            <div class="category-icon">📅</div>
+            <h3>Atividade — 27/11/2026</h3>
+            <p><strong>Tema da aula: </strong> Principais Bibliotecas para Interface Gráfica em Python</p>
+            <p>Pesquisa e seminário em grupo sobre a biblioteca Kivy: origem, vantagens, desvantagens e casos de uso. Como demonstração prática, desenvolvemos no PyCharm um jogo Pong com raquetes controladas pelo teclado, além do roteiro passo a passo de instalação e código.</p>
+            <div class="document-link">
+              <strong>Arquivo disponibilizado pela professora:</strong>
+              <a href="assets/pdfs/06_2026-11_Bibliotecas_GUI_Python.pdf" target="_blank">PDF de Orientação da Atividade</a>
+            </div>
+            <div class="tags">
+              <span>Kivy</span>
+              <span>GUI</span>
+              <span>PyCharm</span>
+              <span>Python</span>
+            </div>
+          </div>
+
+          <div class="portfolio-category-card">
+            <div class="category-icon">📅</div>
+            <h3>Atividade — Dez 2026</h3>
+            <p><strong>Tema: </strong> Participação na Semana da Tecnologia FATEC</p>
+            <p>Participação como ouvinte na Semana da Tecnologia da FATEC, com presença em todas as palestras e atividades. A semana abordou temas atuais como Inteligência Artificial aplicada ao mercado de trabalho, metodologias ágeis e inovação tecnológica.</p>
+            <div class="document-link">
+              <strong>Certificados obtidos:</strong>
+            </div>
+            <div class="document-link">
+              <a href="assets/pdfs/Certificado_Abertura_Oficial.pdf" target="_blank">Certificado de Abertura Oficial</a><br>
+              <a href="assets/pdfs/Certificado_Mentoria_I.pdf" target="_blank">Certificado de Mentoria I</a><br>
+              <a href="assets/pdfs/Certificado_Mentoria_III.pdf" target="_blank">Certificado de Mentoria III</a><br>
+              <a href="assets/pdfs/Certificado_Pitches_Premiacao.pdf" target="_blank">Certificado de Pitches e Premiação</a>
+            </div>
+            <div class="tags">
+              <span>Evento</span>
+              <span>Certificado</span>
+              <span>Palestras</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =========================
+     PROJETO DESTAQUE
+========================== -->
+<section class="section section-dark">
+  <div class="container">
+
+    <div class="section-title">
+      <p>02 — PROJETO DESTAQUE</p>
+      <h2>Projetos — ÁGIL</h2>
+      <p class="section-subtitle">
+        Projeto interdisciplinar e mini-projeto de POO desenvolvidos ao longo do curso.
+      </p>
+    </div>
+
+    <div class="project-featured">
+      <div class="project-card">
+        <span class="project-highlight" style="background-color: #097D6A;">POO</span>
+        <div class="project-content">
+          <h3>MINI ÁGIL - GERENCIAMENTO DE PRODUTOS</h3>
+          <p><strong>Tema: </strong> Sistema de controle de produtos e estoque em Python (Avaliação II — POO)</p>
+
+          <div class="project-description">
+            <h4>Escopo:</h4>
+            <p>Versão reduzida do ÁGIL para aplicar os pilares da Programação Orientada a Objetos. O sistema cadastra, edita e exclui produtos e controla as movimentações de entrada e saída de estoque, com validações nas regras de negócio.</p>
+
+            <h4>Etapas:</h4>
+            <ul>
+              <li><strong>Etapa 1 — Classes base:</strong> classe <code>Produto</code> com atributos protegidos, construtor, getters e setters.</li>
+              <li><strong>Etapa 2 — Métodos:</strong> regras de negócio (preço e estoque não podem ser negativos) e método <code>__str__</code>.</li>
+              <li><strong>Etapa 3 — Herança e polimorfismo:</strong> <code>EntradaEstoque</code> e <code>SaidaEstoque</code> herdam de <code>MovimentacaoEstoque</code> e sobrescrevem o <code>processar()</code>.</li>
+              <li><strong>Etapa 4 — Interface e execução:</strong> <code>main.py</code> com interface gráfica em customtkinter.</li>
+            </ul>
+
+            <h4>Tecnologias:</h4>
+            <p>Python e CustomTkinter.</p>
+
+            <h4>Integrantes:</h4>
+            <ul>
+              <li>Alice</li>
+              <li>Henrique Correa</li>
+              <li>Lívia Hayashida</li>
+              <li>Sara Rossi</li>
+              <li>Vicenzo Cirilo</li>
+            </ul>
+
+            <h4>Resultados e Anexos:</h4>
+            <p><strong>Código-fonte (versão final):</strong>
+              <a href="assets/poo/mini-agil.zip" target="_blank" class="button-link">Baixar projeto</a>
+            </p>
+            <p><strong>Enunciado da atividade:</strong>
+              <a href="assets/pdfs/Avaliacao_II_Projeto_POO.pdf" target="_blank" class="button-link">Ver PDF</a>
+            </p>
+            <p><strong>Documentação completa do projeto:</strong>
+              <a href="assets/pdfs/08_2026-09_Projeto_Integrador_Agil.pdf" target="_blank" class="button-link">Ver Projeto Integrador</a>
+            </p>
+          </div>
+
+          <div class="tags">
+            <span>Python</span>
+            <span>POO</span>
+            <span>Herança</span>
+            <span>Polimorfismo</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- =========================
+             CONCLUSÃO
+        ========================== -->
+    <section class="section portfolio-conclusion">
+
+      <div class="container">
+
+        <div class="conclusion-content">
+
+          <div class="section-title">
+            <p>03 — CONCLUSÃO</p>
+            <h2>Reflexões sobre o Aprendizado</h2>
+          </div>
+
+          <div class="conclusion-text">
+            <p>
+              O portfólio digital representa um registro vital do meu percurso de aprendizado
+              em Programação Orientada a Objetos. Cada atividade documentada reflete não apenas
+              o cumprimento de requisitos acadêmicos, mas também meu compromisso com a
+              compreensão profunda e aplicação prática dos conceitos apresentados.
+            </p>
+
+            <p>
+              Da instalação inicial do ambiente Java ao desenvolvimento do projeto ÁGIL,
+              a jornada destaca a evolução de habilidades técnicas, capacidade de trabalho
+              em equipe e visão estratégica para solução de problemas.
+            </p>
+
+            <p>
+              Este portfólio serve como um repositório vivo de aprendizados, erros corrigidos,
+              insights obtidos e conhecimentos consolidados, que serão fundamentais para
+              minha atuação profissional na área de tecnologia.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =========================
+         FOOTER
+    ========================== -->
+  <footer class="footer">
+
+    <div class="container footer-content">
+
+      <p>
+        © 2026 Henrique Correa.
+      </p>
+
+      <p>
+        Portfólio Digital — Programação Orientada a Objetos, FATEC Indaiatuba
+      </p>
+
+    </div>
+
+  </footer>
+
 </body>
 
 </html>

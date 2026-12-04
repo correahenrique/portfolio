@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Henrique Correa - Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#experiencia">Experiência</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#formacao">Formação</a>
+            <a href="portfolio.html" style="animation: mudarCorRGB 5s infinite; font-weight: bold;">Portfólio
+                Digital</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+    <main>
+        <section id="inicio" class="inicio">
+            <p>Desenvolvedor de Software</p>
+            <h2>Olá! Sou o Henrique Correa.</h2>
+            <p>
+                Desenvolvedor de software em constante evolução,
+                apaixonado por tecnologia e aprendizado.
+            </p>
+            <a class="botao" href="#projetos">Ver projetos</a>
+        </section>
+        <section id="sobre">
+            <h2>Sobre mim</h2>
+            <p>
+                Sou estudante de Desenvolvimento de Software
+                Multiplataforma na FATEC e tenho formação técnica
+                em Informática e Administração pela FIEC.
+            </p>
+            <p>
+                Atualmente faço estágio como QA na VILT Group,
+                realizando testes manuais e aprendendo sobre
+                testes automatizados.
+            </p>
+        </section>
+        <section id="experiencia">
+            <h2>Experiência</h2>
+            <div class="card">
+                <h3>VILT Group - Estagiário de QA</h3>
+                <p>
+                    Realização de testes manuais e aprendizado
+                    de tecnologias utilizadas em testes automatizados.
+                </p>
+            </div>
+        </section>
+        <section id="projetos">
+            <h2>Projetos</h2>
+            <div class="card">
+                <h3>PetMatch</h3>
+                <p>
+                    Aplicação web criada para facilitar o processo
+                    de adoção de animais, aproximando ONGs e adotantes.
+                </p>
+                <p><strong>HTML, CSS, Java, JavaScript e MySQL.</strong></p>
+            </div>
+            <div class="card">
+                <h3>IA na Administração Empresarial</h3>
+                <p>
+                    Pesquisa sobre como a inteligência artificial
+                    pode otimizar processos e criar novas possibilidades
+                    dentro das empresas.
+                </p>
+            </div>
+        </section>
+        <section id="formacao">
+            <h2>Formação</h2>
+            <ul>
+                <li>Técnico em Informática - FIEC (Concluído)</li>
+                <li>Técnico em Administração - FIEC (Concluído)</li>
+                <li>DSM - FATEC (Cursando)</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Tecnologias</h2>
+            <p>
+                HTML | CSS | JavaScript | Python | Java |
+                MySQL | MongoDB | Git | GitHub
+            </p>
+        </section>
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>
+                <a href="https://github.com/correahenrique" target="_blank">
+                    GitHub
+                </a>
+            </p>
+            <p>
+                <a href="https://www.linkedin.com/in/henriquecorreamprates/" target="_blank">
+                    LinkedIn
+                </a>
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Henrique Correa</p>
+        <p>Curiosidade: sou vascaíno ⚽</p>
+    </footer>
+</body>
+
+</html>
