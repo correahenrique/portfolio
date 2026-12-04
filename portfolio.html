@@ -40,6 +40,12 @@
         <li><a href="index.html#contato">Contato</a></li>
       </ul>
 
+      <button class="menu-toggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
     </nav>
   </header>
 
@@ -166,6 +172,10 @@
               <strong>Arquivo disponibilizado pela professora:</strong>
               <a href="assets/pdfs/03_2026-09_POO_Com_Listas.pdf" target="_blank">PDF da Atividade de POO com Listas</a>
             </div>
+            <div class="document-link">
+              <strong>Arquivos da atividade para download:</strong>
+              <a href="assets/poo/poo_com_listas.zip" target="_blank">Código completo das atividades POO (13 exercícios)</a>
+            </div>
             <div class="tags">
               <span>POO</span>
               <span>Listas</span>
@@ -181,6 +191,10 @@
             <div class="document-link">
               <strong>Arquivo disponibilizado pela professora:</strong>
               <a href="assets/pdfs/04_2026-09_Estudo_Caso_Tkinter_SQLite.pdf" target="_blank">PDF do Estudo de Caso com Tkinter e SQLite</a>
+            </div>
+            <div class="document-link">
+              <strong>Código da atividade para download:</strong>
+              <a href="assets/poo/sqlite_atividade.zip" target="_blank">Sistema de presença de alunos com Tkinter e SQLite</a>
             </div>
             <div class="tags">
               <span>SQLite</span>
@@ -213,6 +227,10 @@
             <div class="document-link">
               <strong>Arquivo disponibilizado pela professora:</strong>
               <a href="assets/pdfs/06_2026-11_Bibliotecas_GUI_Python.pdf" target="_blank">PDF de Orientação da Atividade</a>
+            </div>
+            <div class="document-link">
+              <strong>Código da demonstração:</strong>
+              <a href="assets/poo/kivy_pong.zip" target="_blank">Jogo Pong desenvolvido com Kivy (PyCharm)</a>
             </div>
             <div class="tags">
               <span>Kivy</span>
@@ -380,6 +398,51 @@
     </div>
 
   </footer>
+
+  <!-- =========================
+         MENU MOBILE
+    ========================== -->
+  <script>
+    // Menu hamburguer toggle
+    document.addEventListener('DOMContentLoaded', function() {
+      const menuToggle = document.querySelector('.menu-toggle');
+      const navLinks = document.querySelector('.nav-links');
+
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener('click', function() {
+          navLinks.classList.toggle('active');
+
+          // Animar os spans do botão hamburguer
+          const spans = menuToggle.querySelectorAll('span');
+          if (navLinks.classList.contains('active')) {
+            spans[0].style.transform = 'rotate(45deg) translate(6px, 6px)';
+            spans[1].style.opacity = '0';
+            spans[2].style.transform = 'rotate(-45deg) translate(6px, -6px)';
+            menuToggle.setAttribute('aria-label', 'Fechar menu');
+          } else {
+            spans[0].style.transform = 'none';
+            spans[1].style.opacity = '1';
+            spans[2].style.transform = 'none';
+            menuToggle.setAttribute('aria-label', 'Abrir menu');
+          }
+        });
+
+        // Fechar menu ao clicar em um link
+        const navItems = navLinks.querySelectorAll('a');
+        navItems.forEach(item => {
+          item.addEventListener('click', function() {
+            navLinks.classList.remove('active');
+
+            const spans = menuToggle.querySelectorAll('span');
+            spans[0].style.transform = 'none';
+            spans[1].style.opacity = '1';
+            spans[2].style.transform = 'none';
+            menuToggle.setAttribute('aria-label', 'Abrir menu');
+          });
+        });
+      }
+    });
+  </script>
 
 </body>
 

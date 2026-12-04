@@ -42,6 +42,12 @@
         <li><a href="index.html#contato">Contato</a></li>
       </ul>
 
+      <button class="menu-toggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
     </nav>
   </header>
 
@@ -613,6 +619,51 @@
     </div>
 
   </footer>
+
+  <!-- =========================
+         MENU MOBILE
+    ========================== -->
+  <script>
+    // Menu hamburguer toggle
+    document.addEventListener('DOMContentLoaded', function() {
+      const menuToggle = document.querySelector('.menu-toggle');
+      const navLinks = document.querySelector('.nav-links');
+
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener('click', function() {
+          navLinks.classList.toggle('active');
+
+          // Animar os spans do botão hamburguer
+          const spans = menuToggle.querySelectorAll('span');
+          if (navLinks.classList.contains('active')) {
+            spans[0].style.transform = 'rotate(45deg) translate(6px, 6px)';
+            spans[1].style.opacity = '0';
+            spans[2].style.transform = 'rotate(-45deg) translate(6px, -6px)';
+            menuToggle.setAttribute('aria-label', 'Fechar menu');
+          } else {
+            spans[0].style.transform = 'none';
+            spans[1].style.opacity = '1';
+            spans[2].style.transform = 'none';
+            menuToggle.setAttribute('aria-label', 'Abrir menu');
+          }
+        });
+
+        // Fechar menu ao clicar em um link
+        const navItems = navLinks.querySelectorAll('a');
+        navItems.forEach(item => {
+          item.addEventListener('click', function() {
+            navLinks.classList.remove('active');
+
+            const spans = menuToggle.querySelectorAll('span');
+            spans[0].style.transform = 'none';
+            spans[1].style.opacity = '1';
+            spans[2].style.transform = 'none';
+            menuToggle.setAttribute('aria-label', 'Abrir menu');
+          });
+        });
+      }
+    });
+  </script>
 
 </body>
 
